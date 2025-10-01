@@ -6,8 +6,9 @@ import MyText from './MyText';
 export default function App() {
   return (
     <View style={styles.container}>
-      <MyText />
+      <MyText text="Eu disse: Eu quero meu beneficio se nao eu vou derrubar tudo dentro do crás!" color="white"/>
       <MyButton />
+      <MyText text="Que texto é esse engraçado?"/>
       <StatusBar style="auto" />
     </View>
   );
@@ -16,7 +17,7 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#878907',
+    backgroundColor: 'lightblue',
     alignItems: 'center',
     justifyContent: 'center',
   },

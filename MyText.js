@@ -1,7 +1,7 @@
 import { Text } from 'react-native';
 
-export default function MyText() {
+export default function MyText(props) {
     return (
-        <Text>Eu disse: Eu quero meu beneficio se nao eu vou derrubar tudo dentro do crás!</Text>
+        <Text style={{ color: props.color }}>{ props.text }</Text>
     )
 }
